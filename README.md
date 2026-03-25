@@ -73,23 +73,32 @@ Epsilon decays from 1.0 -> 0.01 over training
 
 ## Project Structure
 
+
 ```
 taxi-navigator/
-├── config.py         # All hyperparameters
-├── agent.py          # Q-Learning agent (Q-table, learn, choose_action)
-├── train.py          # Training loop with logging
-├── evaluate.py       # Watch trained agent solve live in terminal
-├── plot.py           # Reward and steps learning curves
-├── analyze.py        # Q-table inspection and heatmap
-├── requirements.txt  # Dependencies
-├── models/
-│   ├── q_table.npy   # Saved Q-table after training
-│   ├── rewards.npy   # Reward log per episode
-│   └── steps.npy     # Steps log per episode
-└── results/
-    ├── training_curves.png   # Reward + steps plots
-    └── q_table_analysis.png  # Q-value heatmap + action distribution
+├── app.py                 # 🚕 Streamlit web app (interactive RL demo)
+├── README.md              # 📄 Project documentation
+├── requirements.txt       # 📦 Dependencies
+├── .gitignore             # 🚫 Ignored files
+
+├── core/                  # 🧠 Core RL logic
+│   ├── agent.py           # Q-Learning agent (Q-table, learning logic)
+│   └── config.py          # Hyperparameters (alpha, gamma, epsilon)
+
+├── scripts/               # ⚙️ Training & analysis scripts
+│   ├── train.py           # Training loop
+│   ├── evaluate.py        # Run trained agent in terminal
+│   ├── plot.py            # Plot learning curves
+│   └── analyze.py         # Q-table visualization & insights
+
+├── models/                # 💾 Saved model
+│   └── q_table.npy        # Trained Q-table (used by app)
+
+└── results/               # 📊 Generated outputs (optional)
+    ├── training_curves.png
+    └── q_table_analysis.png
 ```
+
 
 ---
 

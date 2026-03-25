@@ -1,0 +1,16 @@
+# Core RL Environment
+gymnasium==0.29.1
+
+# Numerical Computing
+numpy==1.26.4
+
+# Visualization & Plotting
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# Progress Bar
+tqdm==4.66.4
+
+#frontend
+streamlit
+pillow

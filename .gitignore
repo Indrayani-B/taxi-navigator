@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+rl_proj_env/
+venv/
+env/
+
+# Hidden files
+.lh/
+.DS_Store
+Thumbs.db
+
+# Results / outputs
+results/
+
+# Model logs (keep only q_table.npy)
+models/rewards.npy
+models/steps.npy
+
+# Optional cache inside core
+core/__pycache__/
